@@ -1,0 +1,1 @@
+![](https://github.com/NazarKornienko/kursach/blob/master/bpmn.svg)
