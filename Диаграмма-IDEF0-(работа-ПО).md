@@ -1,0 +1,1 @@
+![](https://github.com/NazarKornienko/kursach/blob/master/idef0%20(4).jpg)
